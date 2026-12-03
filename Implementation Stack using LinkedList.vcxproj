@@ -141,6 +141,11 @@
   <ItemGroup>
     <ClCompile Include="Implementation Stack using LinkedList.cpp" />
   </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Engineer.h" />
+    <ClInclude Include="Linkedlist.h" />
+    <ClInclude Include="Stack.h" />
+  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>
